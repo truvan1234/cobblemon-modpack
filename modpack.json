@@ -1,0 +1,65 @@
+﻿{
+  "files": [
+    {
+      "name": "mods",
+      "path": "",
+      "url": "https://raw.githubusercontent.com/truvan1234/cobblemon-modpack/main/mods",
+      "type": "FOLDER"
+    },
+    {
+      "name": "cobblemon-additions-4.1.6.jar",
+      "path": "mods/",
+      "size": 1961229,
+      "sha1": "293c0fd6354114cd45d2dd8e4e771d48b1d89200",
+      "url": "https://raw.githubusercontent.com/truvan1234/cobblemon-modpack/main/mods/cobblemon-additions-4.1.6.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "cobblemon-battle-positions-1.1.3.jar",
+      "path": "mods/",
+      "size": 58572,
+      "sha1": "2edbf7224a689b3463327f2970b481fd8e4ceae8",
+      "url": "https://raw.githubusercontent.com/truvan1234/cobblemon-modpack/main/mods/cobblemon-battle-positions-1.1.3.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "Cobbreeding-fabric-2.4.1.jar",
+      "path": "mods/",
+      "size": 477771,
+      "sha1": "4de6e86541ab2d94b1327ce68a26771e8f33f030",
+      "url": "https://raw.githubusercontent.com/truvan1234/cobblemon-modpack/main/mods/Cobbreeding-fabric-2.4.1.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "infinite-music-0.4.6.jar",
+      "path": "mods/",
+      "size": 45913,
+      "sha1": "72ac27231cd80aab7ea509da6694c3696dc4c96a",
+      "url": "https://raw.githubusercontent.com/truvan1234/cobblemon-modpack/main/mods/infinite-music-0.4.6.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "moar-concrete-1.3.1.jar",
+      "path": "mods/",
+      "size": 777538,
+      "sha1": "541410660ff1198e24b99e007267a7ec256498e2",
+      "url": "https://raw.githubusercontent.com/truvan1234/cobblemon-modpack/main/mods/moar-concrete-1.3.1.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "nethermap-4.0.0-1.21.1.jar",
+      "path": "mods/",
+      "size": 21464,
+      "sha1": "4a4849b36757a268253a3a87b4a02b60f59816a6",
+      "url": "https://raw.githubusercontent.com/truvan1234/cobblemon-modpack/main/mods/nethermap-4.0.0-1.21.1.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "PastureLoot-fabric-2.0.0+1.21.1.jar",
+      "path": "mods/",
+      "size": 486720,
+      "sha1": "9ac148051f91330eb2be4d388b23d946f56a56b1",
+      "url": "https://raw.githubusercontent.com/truvan1234/cobblemon-modpack/main/mods/PastureLoot-fabric-2.0.0+1.21.1.jar",
+      "type": "MOD"
+    }
+  ]
